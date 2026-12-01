@@ -1,8 +1,9 @@
 # Windows
 Thumbs.db
 Desktop.ini
-/*.csproj
-/*.sln
+**/*.csproj
+**/*.sln
+**/*.slnx
 
 # macOS
 .DS_Store
