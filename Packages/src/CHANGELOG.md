@@ -1,3 +1,10 @@
+## [5.15.2](https://github.com/mob-sakai/UIEffect/compare/5.15.1...5.15.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* correct URP ShaderGraph dependency ([9e223d2](https://github.com/mob-sakai/UIEffect/commit/9e223d2fc49786f2e803d0a6234b024340a33c2b)), closes [#418](https://github.com/mob-sakai/UIEffect/issues/418)
+
 ## [5.15.1](https://github.com/mob-sakai/UIEffect/compare/5.15.0...5.15.1) (2026-11-26)
 
 
