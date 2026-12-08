@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "com.coffee.ui-effect": "5.15.1",
-    "com.coffee.ui-effect-shadergraph-builtin": "5.15.1"
+    "com.coffee.ui-effect.shadergraph-builtin": "5.15.1"
   },
   "keywords": [
     "ui",
